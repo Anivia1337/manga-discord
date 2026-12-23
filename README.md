@@ -46,3 +46,7 @@ The program starts by itself after you sign in to Windows, without a window. The
 ```
 python Z:\coding\manga-discord\test_manga_discord.py
 ```
+
+## License
+
+MIT
